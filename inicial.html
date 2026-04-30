@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sabor e Arte | Restaurante</title>
+    <link rel="icon" type="image/png" href="logo 3.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="navbar_marca">
+        <img src="logo 3.png" alt="Logo do Sabor e Arte" class="navbar_logo" />
+        <label>Sabor e Arte</label>
+      </div>
+
+      <div class="navbar_links">
+        <a onclick="navegar('home.html')">Home</a>
+        <a onclick="navegar('sobre.html')">Sobre</a>
+        <a onclick="navegar('fale_conosco.html')">Fale Conosco</a>
+      </div>
+
+      <div id="auth-buttons" class="navbar_auth">
+        <a onclick="abrirModal('login')">Entrar</a>
+        <a onclick="abrirModal('cadastro')">Cadastrar</a>
+      </div>
+
+      <div id="user-profile" class="navbar_user" style="display: none">
+        <span id="user-name"></span>
+        <button onclick="logout()">Sair</button>
+        <button onclick="excluirConta()">Apagar Conta</button>
+      </div>
+    </nav>
+
+    <!-- Estrutura do Modal -->
+    <div id="modalAuth" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="fecharModal()">&times;</span>
+        <div id="form-container">
+          <!-- O conteúdo muda entre Login e Cadastro via JS -->
+        </div>
+      </div>
+    </div>
+
+    <div id="loader" class="loader"></div>
+
+    <main class="container">
+      <!-- Div que receberá as animações -->
+      <div id="conteudo" class="slide-in">
+        <!-- As páginas serão carregadas aqui -->
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+  <footer class="site-footer">
+    <div class="site-footer_cima">
+      <div>
+        <h3>Sabor e Arte</h3>
+        <p>© 2026 Sabor e Arte</p>
+        <img src="logo1_principal.png" class="footer-logo" alt="footer-logo" />
+      </div>
+
+      <div>
+        <h4>Horário de funcionamento</h4>
+        <div id="footer-horarios">
+          <p>Consulte os horários na página Sobre.</p>
+        </div>
+      </div>
+
+      <div>
+        <h4>Endereço</h4>
+        <p>Edifício Eco Sapucaí, Centro, Rio de Janeiro - RJ, Brasil.</p>
+      </div>
+    </div>
+
+    <div class="site-footer_baixo">
+      <p>Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</html>

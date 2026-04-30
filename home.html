@@ -1,0 +1,54 @@
+<section class="bloco">
+  <div class="bloco_conteudo">
+    <p class="bloco_eyebrow">Comida Caseira De Verdade</p>
+    <h1>Bem-vindo ao Sabor e Arte</h1>
+    <p class="bloco_texto">
+      Descubra pratos preparados com cuidado, ingredientes selecionados e uma
+      experiência acolhedora do início ao fim.
+    </p>
+  </div>
+</section>
+
+<section class="catalogo">
+  <div class="catalogo_topo">
+    <div>
+      <h2>Faça seu pedido</h2>
+      <p>Escolha sua refeição, bebida ou sobremesa favorita.</p>
+    </div>
+
+    <div id="cart-button" onclick="toggleCarrinho()">
+      <img src="shopping-cart.png" alt="Carrinho" />
+      <span id="cart-count">0</span>
+    </div>
+  </div>
+
+  <div class="catalogo_filtros">
+    <select onchange="filtrarCategoria(this.value)">
+      <option value="all">Todos</option>
+      <option value="Guarnicao">Guarnição</option>
+      <option value="Proteina">Proteína</option>
+      <option value="Bebida">Bebidas</option>
+      <option value="Sobremesa">Sobremesas</option>
+    </select>
+
+    <input
+      type="text"
+      placeholder="Buscar produto..."
+      oninput="buscarProduto(this.value)"
+    />
+  </div>
+
+  <div id="produtos" class="grid-produtos"></div>
+</section>
+
+<aside id="carrinho" class="carrinho-fechado">
+  <div class="carrinho-grupo">
+    <img src="logo 1.png" class="carrinho-logo" alt="" />
+    <h2>Seu carrinho</h2>
+  </div>
+  <ul id="listaCarrinho"></ul>
+  <p>
+    <b>Total: R$ <span id="total">0</span></b>
+  </p>
+  <button onclick="finalizarPedido()">Finalizar pedido</button>
+</aside>
